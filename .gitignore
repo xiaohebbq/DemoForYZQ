@@ -1,0 +1,39 @@
+# Visual Studio
+.vs/
+**/.vs/
+*.VC.db
+*.VC.opendb
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Win32 build outputs
+**/Debug.win32/
+**/Release.win32/
+
+# CMake / generic build outputs
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Android local / build files
+proj.android/.gradle/
+proj.android/build/
+proj.android/app/build/
+proj.android/local.properties
+
+# Xcode generated files
+**/xcuserdata/
+**/*.xcuserstate
+DerivedData/
+
+# Common generated files
+*.log
+*.tmp
+*.temp
+Thumbs.db
+.DS_Store
